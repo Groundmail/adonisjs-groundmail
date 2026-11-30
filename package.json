@@ -55,7 +55,7 @@
     "@adonisjs/mail": "^10.4.0",
     "@types/node": "^22",
     "@types/nodemailer": "^8.0.1",
-    "tsup": "^8.5.0",
+    "tsup": "^9.0.0",
     "typescript": "^5",
     "vitest": "^5.1.1"
   },
